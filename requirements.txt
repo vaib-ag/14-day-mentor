@@ -1,0 +1,7 @@
+python-telegram-bot==22.7
+google-genai
+python-dotenv
+psycopg2-binary
+lxml
+apscheduler
+pydantic

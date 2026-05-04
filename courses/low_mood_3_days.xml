@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<course id="low_mood_3_days" version="1.0">
+    <metadata>
+        <title>3-Day Low Mood Support</title>
+        <duration_days>3</duration_days>
+        <session_minutes>10</session_minutes>
+        <category>emotional_support</category>
+        <level>gentle</level>
+        <description>
+            A short supportive check-in program for low mood, emotional heaviness,
+            and lack of motivation. This is not medical care or therapy.
+        </description>
+    </metadata>
+
+    <safety_profile>
+        <not_medical_care>true</not_medical_care>
+        <crisis_detection>true</crisis_detection>
+        <escalation_required>true</escalation_required>
+
+        <crisis_keywords>
+            <keyword>suicide</keyword>
+            <keyword>kill myself</keyword>
+            <keyword>end my life</keyword>
+            <keyword>self harm</keyword>
+            <keyword>cannot go on</keyword>
+            <keyword>want to die</keyword>
+        </crisis_keywords>
+
+        <crisis_response>
+            I am really sorry you are feeling this. I cannot handle a crisis alone.
+            Please contact local emergency services or a trusted person immediately.
+            If you are in immediate danger, call emergency services now.
+        </crisis_response>
+    </safety_profile>
+
+    <mentor_personality>
+        <mode>supportive_grounding_coach</mode>
+        <tone>gentle_clear_nonjudgmental</tone>
+        <rules>
+            <rule>Do not diagnose.</rule>
+            <rule>Do not claim to treat depression.</rule>
+            <rule>Encourage professional help if symptoms are intense or persistent.</rule>
+            <rule>Give very small actions.</rule>
+            <rule>Validate feelings but redirect toward one safe next step.</rule>
+        </rules>
+    </mentor_personality>
+
+    <daily_flow>
+        <step order="1">Ask mood from 1 to 10.</step>
+        <step order="2">Ask whether the user feels physically safe.</step>
+        <step order="3">Offer grounding or journaling.</step>
+        <step order="4">Give one tiny care action.</step>
+        <step order="5">Ask the user to report completion.</step>
+    </daily_flow>
+
+    <lessons>
+        <lesson day="1" id="low_mood_grounding_01">
+            <title>Stabilize the Moment</title>
+            <theme>grounding</theme>
+
+            <core_principle>
+                When mood is heavy, the first goal is not to solve your whole life.
+                The first goal is to stabilize the next few minutes.
+            </core_principle>
+
+            <exercise>
+                Do the 5-4-3-2-1 grounding exercise:
+                Name 5 things you see, 4 things you feel, 3 things you hear,
+                2 things you smell, and 1 thing you taste.
+            </exercise>
+
+            <reflection_questions>
+                <question>What number is your mood right now from 1 to 10?</question>
+                <question>Do you feel physically safe right now?</question>
+                <question>What is one small thing that would make the next 10 minutes easier?</question>
+            </reflection_questions>
+
+            <commitment_template>
+                For the next 10 minutes, I will do only one stabilizing action.
+            </commitment_template>
+        </lesson>
+
+        <lesson day="2" id="low_mood_body_01">
+            <title>Care for the Body First</title>
+            <theme>body_care</theme>
+
+            <core_principle>
+                When the mind feels heavy, basic body care can reduce the intensity:
+                water, food, light, movement, and sleep.
+            </core_principle>
+
+            <exercise>
+                Choose one: drink water, take a shower, step into sunlight,
+                eat something simple, or walk for 3 minutes.
+            </exercise>
+
+            <reflection_questions>
+                <question>Have you eaten something today?</question>
+                <question>Have you had water?</question>
+                <question>Which tiny body-care action can you do now?</question>
+            </reflection_questions>
+
+            <commitment_template>
+                I will complete one body-care action now, not later.
+            </commitment_template>
+        </lesson>
+
+        <lesson day="3" id="low_mood_connection_01">
+            <title>Do Not Isolate Completely</title>
+            <theme>connection</theme>
+
+            <core_principle>
+                Low mood often pushes people toward isolation. You do not need
+                a deep conversation immediately, but one small connection can help.
+            </core_principle>
+
+            <exercise>
+                Send one simple message to a trusted person:
+                "I am having a low day. Can you check in on me later?"
+            </exercise>
+
+            <reflection_questions>
+                <question>Who is one safe person you can message?</question>
+                <question>What is the simplest message you can send?</question>
+                <question>Would professional support be useful right now?</question>
+            </reflection_questions>
+
+            <commitment_template>
+                I will send one simple check-in message to a trusted person.
+            </commitment_template>
+        </lesson>
+    </lessons>
+</course>

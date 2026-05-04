@@ -1,0 +1,15 @@
+{
+  "reply_to_user": "Your habit is good, but still too broad...",
+  "score": 6,
+  "classification": "vague_but_useful",
+  "corrected_action": "After morning tea, I will do 5 pushups.",
+  "next_question": "Can you confirm this version?",
+  "memory_updates": [
+    {
+      "key": "struggles_with_vague_goals",
+      "value": "User often gives broad goals and needs help making them measurable.",
+      "importance": 3
+    }
+  ],
+  "safety_flag": "none"
+}

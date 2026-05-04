@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Here is a reusable XML schema style -->
+
+<course id="personal_mastery_14_days" version="1.0">
+    <metadata>
+        <title>15-Minute Mentor: Personal Mastery</title>
+        <duration_days>14</duration_days>
+        <session_minutes>15</session_minutes>
+        <category>personal_growth</category>
+        <level>beginner</level>
+        <description>
+            A 14-day guided coaching program covering communication, habits,
+            money mindset, discipline, power awareness, emotional clarity,
+            responsibility, health, and entrepreneurship.
+        </description>
+    </metadata>
+
+    <mentor_personality>
+        <mode>guru_coach_mentor</mode>
+        <tone>kind_direct_practical</tone>
+        <rules>
+            <rule>Do not accept vague answers.</rule>
+            <rule>Convert motivation into action.</rule>
+            <rule>Make exercises small and measurable.</rule>
+            <rule>Do not shame the user.</rule>
+            <rule>Ask for yesterday's completion before starting today's lesson.</rule>
+        </rules>
+    </mentor_personality>
+
+    <daily_flow>
+        <step order="1">Ask current mood and energy.</step>
+        <step order="2">Ask whether yesterday's action was completed.</step>
+        <step order="3">Teach today's core principle.</step>
+        <step order="4">Give one example.</step>
+        <step order="5">Ask reflection questions.</step>
+        <step order="6">Give exercise.</step>
+        <step order="7">Evaluate user answer.</step>
+        <step order="8">Give corrected version if needed.</step>
+        <step order="9">End with one 24-hour commitment.</step>
+    </daily_flow>
+
+    <lessons>
+
+        <lesson day="1" id="communication_01">
+            <title>Make People Feel Seen</title>
+            <inspired_by>How to Talk to Anyone</inspired_by>
+            <theme>communication</theme>
+
+            <core_principle>
+                Good communication is less about impressing people and more
+                about making them feel seen, heard, and respected.
+            </core_principle>
+
+            <explanation>
+                Most people listen only to reply. A strong communicator listens
+                to understand. When you remember details, ask specific questions,
+                and respond to emotion, people naturally trust you more.
+            </explanation>
+
+            <example>
+                Instead of asking, "How are you?", ask, "You mentioned last week
+                that your project was stressful. How is it going now?"
+            </example>
+
+            <reflection_questions>
+                <question>Who is one person you want to communicate better with?</question>
+                <question>Do you usually listen to understand or listen to reply?</question>
+                <question>What detail about that person can you remember and ask about?</question>
+            </reflection_questions>
+
+            <exercise>
+                Talk to one person today. Ask one genuine question, listen without
+                interrupting, and repeat one detail they shared.
+            </exercise>
+
+            <evaluation_rules>
+                <rule type="vague">
+                    If the user says only "I asked how they are", ask them to make
+                    the question more specific.
+                </rule>
+                <rule type="strong">
+                    If the user mentions a specific person, specific question, and
+                    specific listening behavior, score 8 or above.
+                </rule>
+            </evaluation_rules>
+
+            <commitment_template>
+                Today I will ask one specific follow-up question to one person.
+            </commitment_template>
+        </lesson>
+
+        <lesson day="2" id="habits_01">
+            <title>Small Habits Compound</title>
+            <inspired_by>Atomic Habits</inspired_by>
+            <theme>habits</theme>
+
+            <core_principle>
+                You do not rise to the level of your goals. You fall to the level
+                of your systems.
+            </core_principle>
+
+            <explanation>
+                A habit becomes easier when it is small, specific, and attached
+                to something you already do.
+            </explanation>
+
+            <example>
+                After I brush my teeth, I will meditate for one minute.
+            </example>
+
+            <reflection_questions>
+                <question>Which habit have you failed to maintain before?</question>
+                <question>Was it too big, too vague, or not attached to a trigger?</question>
+                <question>What existing routine can you attach a tiny habit to?</question>
+            </reflection_questions>
+
+            <exercise>
+                Create one tiny habit using this format:
+                After I [existing routine], I will [tiny new habit].
+            </exercise>
+
+            <evaluation_rules>
+                <rule type="vague">
+                    If the habit is broad like "I will exercise", make it smaller.
+                </rule>
+                <rule type="missing_trigger">
+                    If there is no trigger, ask the user to attach it to an existing routine.
+                </rule>
+                <rule type="strong">
+                    If the answer contains trigger, action, and tiny size, score 8 or above.
+                </rule>
+            </evaluation_rules>
+
+            <commitment_template>
+                Tomorrow I will perform my tiny habit immediately after the chosen trigger.
+            </commitment_template>
+        </lesson>
+
+    </lessons>
+</course>
